@@ -12,7 +12,14 @@ select = [
 ]
 ignore = [
     "E501",   # line too long (let formatter handle it)
+    "F403",   # star imports
+    "F405",   # names from star imports
 ]
 
 [tool.ruff.format]
 quote-style = "double"
+
+[dependency-groups]
+dev = [
+    "ruff==0.17.8",  # CI's shared lint job installs this same version
+]
