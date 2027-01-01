@@ -19,7 +19,3 @@ ignore = [
 [tool.ruff.format]
 quote-style = "double"
 
-[dependency-groups]
-dev = [
-    "ruff==0.17.8",  # CI's shared lint job installs this same version
-]
